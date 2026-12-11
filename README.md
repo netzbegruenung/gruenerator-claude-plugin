@@ -12,7 +12,16 @@ Der [Grünerator](https://gruenerator.eu) ist die KI-Plattform für Bündnis 90/
 
 Nach der Installation den Connector **Grünerator** verbinden. Es öffnet sich die Grünerator-Anmeldung, danach bestätigst du auf einer Zustimmungsseite, worauf Claude zugreifen darf (Suche, eigene Inhalte lesen oder schreiben, Projekte, Medien). Du brauchst ein Grünerator-Konto. Die ausführliche Anleitung steht in der [Grünerator-Doku](https://doku.gruenerator.eu/docs/guides/verbinden/gruenerator-mit-ki-chat-verbinden).
 
-Ändernde Aktionen sind eigene Werkzeuge (`…_write`, `…_delete`), und Löschen, Teilen oder Beiträge in Projekten fragen vor der Ausführung zurück.
+## Was die Werkzeuge ändern können
+
+Neben Anlegen und Bearbeiten eigener Inhalte kann der Server:
+
+- **Löschen:** eigene Dokumente, Notebooks, Medien, Rezepte, Agents und wiederkehrende Aufgaben in den Papierkorb legen; eigene nuudel-Umfragen löschen.
+- **Veröffentlichen und teilen:** die eigene Website auf grsites.de veröffentlichen oder offline nehmen; Dokumente, Notebooks und Agents mit einem Projekt teilen; in Projekten Beiträge und Kommentare schreiben; ein Projekt oder Notebook öffentlich stellen.
+- **An andere Dienste senden:** auf der eigenen Antragsgrün-Seite einen Antrag einreichen und die Tagesordnung setzen oder eine Seite anlegen (Antragsgrün schickt die Zugangsdaten per E-Mail); nuudel-Umfragen anlegen (nuudel schickt die Links per E-Mail); wiederkehrende Aufgaben können ihr Ergebnis per E-Mail schicken.
+- **Zugang ändern:** mit einem Einladungstoken einem Projekt beitreten.
+
+Jede dieser Aktionen ist ein eigenes Werkzeug (`…_write`, `…_delete`), und Löschen, Teilen, Veröffentlichen, Beiträge und Einreichen fragen vor der Ausführung zurück.
 
 ## Daten
 
