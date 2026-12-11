@@ -2,13 +2,15 @@
   "name": "gruenerator",
   "displayName": "Grünerator",
   "version": "1.0.1",
-  "description": "Grüne Programme und Beschlüsse belegt durchsuchen, eigene Notebooks befragen und Dokumente, Boards und Sharepics im Grünerator-Konto erstellen.",
+  "description": "Search Green party programmes and resolutions with sources, query your own notebooks, and create documents, boards and sharepics in your Grünerator account.",
   "author": {
     "name": "Netzbegrünung",
     "url": "https://gruenerator.eu"
   },
   "homepage": "https://doku.gruenerator.eu/docs/guides/verbinden/gruenerator-mit-ki-chat-verbinden",
   "privacyPolicyUrl": "https://gruenerator.eu/datenschutz",
+  "termsOfServiceUrl": "https://gruenerator.eu/nutzungsbedingungen",
+  "supportUrl": "mailto:info@moritz-waechter.de",
   "repository": "https://github.com/netzbegruenung/gruenerator-claude-plugin",
   "keywords": [
     "grüne",
