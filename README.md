@@ -30,3 +30,13 @@ Das Plugin selbst führt nichts aus und speichert nichts. Es enthält nur Skills
 ## Lizenz und Quelltext
 
 AGPL-3.0, wie der Grünerator selbst. Dieses Repository enthält nur das Plugin. Den Quelltext des Servers findest du in [github.com/netzbegruenung/Gruenerator](https://github.com/netzbegruenung/Gruenerator) unter `apps/api/routes/mcp-server/`.
+
+## ChatGPT und Codex
+
+Dasselbe Repository ist auch das Plugin für das Plugin-Verzeichnis von OpenAI. `plugin.json` (Format Agent Plugins, OpenAI-Angaben unter `extensions.com.openai`) und `mcp.json` (OAuth mit dynamischer Clientregistrierung) liegen im Stammverzeichnis, die Skills sind dieselben. Für den Upload im OpenAI-Dashboard wird ein ZIP ohne die Claude-Dateien gebaut:
+
+```bash
+zip -r gruenerator-openai.zip plugin.json mcp.json skills assets LICENSE
+```
+
+Testzugang und Demo-Video gehören nicht ins ZIP, sie werden im Dashboard unter „Prüfdetails“ eingetragen. Den Domain-Nachweis liefert `https://gruenerator.eu/.well-known/openai-apps-challenge` (Challenge Base URL `https://gruenerator.eu`).

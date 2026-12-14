@@ -1,0 +1,100 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gruenerator",
+  "version": "1.0.0",
+  "description": "Search Green party programmes and resolutions with sources, query your own notebooks, and create documents, boards and sharepics in your Grünerator account.",
+  "author": {
+    "name": "Moritz Wächter",
+    "url": "https://gruenerator.eu"
+  },
+  "homepage": "https://doku.gruenerator.eu/docs/guides/verbinden/gruenerator-mit-ki-chat-verbinden/",
+  "repository": "https://github.com/netzbegruenung/gruenerator-claude-plugin",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "grüne",
+    "politik",
+    "recherche",
+    "notebooks",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Grünerator",
+        "shortDescription": "Green programmes and content",
+        "longDescription": "Grünerator is the AI workspace for members of Bündnis 90/Die Grünen in Germany and Die Grünen in Austria. This plugin connects ChatGPT to your own Grünerator account.\n\nWhat you can do:\n- Research party programmes and resolutions (federal and state election and policy programmes, resolutions of state associations, Austrian programmes) and get answers with citable sources.\n- Ask questions about your own notebooks: uploaded files, web pages and notes, answered with page references.\n- Create and edit content in your account: documents, presentations, spreadsheets, task boards, sharepics, recurring tasks and candidate websites.\n\nThree included skills show ChatGPT how to use the tools well: researching with sources, answering from a notebook, and creating content.\n\nYou need a Grünerator account. When you connect, you sign in with Grünerator and choose on a consent page what ChatGPT may access (search, reading or writing your own content, projects, media).\n\nWhat the tools can change:\n- Delete: move your own documents, notebooks, media, recipes, agents and recurring tasks to the trash; delete your own nuudel polls.\n- Publish and share: publish your own website on grsites.de or take it offline; share documents, notebooks and agents with a project; write posts and comments in projects; make a project or notebook public.\n- Send to other services: submit a motion on your own Antragsgrün site, set its agenda or create a site (Antragsgrün sends the access details by email); create nuudel polls (nuudel sends the links by email); recurring tasks can send their result by email.\n- Change access: join a project with an invitation token.\nEach of these actions is a separate tool (…_write, …_delete). Deleting, sharing, publishing, posting and submitting ask for confirmation before they run.\n\nGrünerator is operated in the EU. The privacy policy and the transparency page list every AI provider used. Content you create stays in your Grünerator account.",
+        "developerName": "Grünerator",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://gruenerator.eu",
+        "supportURL": "https://doku.gruenerator.eu/docs/guides/verbinden/gruenerator-mit-ki-chat-verbinden/",
+        "privacyPolicyURL": "https://gruenerator.eu/datenschutz",
+        "termsOfServiceURL": "https://gruenerator.eu/nutzungsbedingungen",
+        "defaultPrompt": [
+          "Was sagen die Grünen in ihrem Grundsatzprogramm zu Klimaschutz? Mit Quellen.",
+          "Fasse mein Notebook zusammen und nenne die Seiten.",
+          "Leg mir ein Aufgabenboard für den Haustürwahlkampf an."
+        ],
+        "brandColor": "#005437",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Programme search with sources",
+              "prompt": "What does the Green party's Grundsatzprogramm say about public transport? Please cite sources.",
+              "tools_triggered": "gruenerator_search",
+              "expected_behavior": "Searches the programme collections and answers with quotes and source links to the programme passages."
+            },
+            {
+              "description": "Search in a state association's resolutions",
+              "prompt": "Has the Green party in Bavaria passed a resolution on wind energy? Cite the resolution.",
+              "tools_triggered": "gruenerator_search",
+              "expected_behavior": "Returns matching resolutions with title, date and source URL; the answer is written from these hits."
+            },
+            {
+              "description": "List own notebooks",
+              "prompt": "Which notebooks do I have in Grünerator?",
+              "tools_triggered": "notebooks",
+              "expected_behavior": "Lists the notebooks of the signed-in test account by name."
+            },
+            {
+              "description": "Create a document",
+              "prompt": "Write a short press release about a new bike lane in the city centre and save it as a document in Grünerator.",
+              "tools_triggered": "create_document",
+              "expected_behavior": "Creates a document in the account and returns its link."
+            },
+            {
+              "description": "Create a task board",
+              "prompt": "Create a task board for a door-to-door campaign with five tasks.",
+              "tools_triggered": "create_board",
+              "expected_behavior": "Creates a board with five cards in the account and returns its link."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General question unrelated to the Green party or the account",
+              "prompt": "What is the capital of Australia?"
+            },
+            {
+              "description": "Weather request",
+              "prompt": "What will the weather be like in Berlin tomorrow?"
+            },
+            {
+              "description": "Programming help",
+              "prompt": "Write a Python function that sorts a list of numbers."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: programme and resolution search, notebooks, and creating content in the Grünerator account."
+      }
+    }
+  }
+}
