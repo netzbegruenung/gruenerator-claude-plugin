@@ -1,23 +1,20 @@
 ---
 name: notebook-befragen
-description: Fragen aus den eigenen Grünerator-Notebooks beantworten, mit Seitenangaben. Für „Was steht in meinem Notebook zu …?“, „Fasse die Dokumente in meinem Notebook X zusammen“, „Finde die Stelle, an der …“, „Stimmt dieses Zitat?“ und für Texte, die auf hochgeladenen Unterlagen (Satzung, Haushalt, Protokolle, Anträge) beruhen sollen.
+description: Mit den Quellen eines Grünerator-Notebooks arbeiten, ohne zu suchen. Für „Welche Dokumente liegen in meinem Notebook?“, „Gliedere / lies mir Abschnitt X vor“, „Wie oft kommt … vor?“, „Stimmt dieses Zitat?“, „Ordne die Quellen nach Datum“ und zum Anlegen und Pflegen von Notebooks. Inhaltliche Fragen an ein Notebook beantwortet der Skill belegt-recherchieren.
 ---
 
-# Aus einem Notebook belegt antworten
+# Mit Notebook-Quellen arbeiten
 
-Ein Notebook ist eine Wissenssammlung im Grünerator: hochgeladene Dateien, Webseiten, Notizen und Wolke-Ordner. Neben den eigenen Notebooks gibt es Notebooks, die der Grünerator pflegt (zum Beispiel das Grundsatzprogramm), und öffentlich geteilte anderer Personen.
+Ein Notebook ist eine Wissenssammlung im Grünerator: hochgeladene Dateien, Webseiten, Notizen und Wolke-Ordner. Neben den eigenen gibt es Notebooks, die der Grünerator pflegt (zum Beispiel das Grundsatzprogramm), und öffentlich geteilte anderer Personen.
 
-## Zwei Wege
+**Inhaltliche Fragen** („Was steht zu …?“) laufen über `gruenerator_search` mit `notebookIds`, wie im Skill belegt-recherchieren beschrieben.
 
-**Schnell, fertige Antwort:** `notebooks` mit `action="search"`, `id` und `query` beantwortet die Frage serverseitig. Die Antwort trägt `[n]`-Marker und eine Quellenliste. Gib die Marker zusammen mit der Quellenliste weiter, sonst lässt sich die Antwort nicht mehr prüfen.
+## Quellen lesen
 
-**Gründlich, mit eigenen Belegen:** Wenn du selbst schreibst, mehrere Aspekte prüfen musst oder genaue Seitenzahlen brauchst:
-
-1. `notebooks` mit `action="list"`. Die id steht im `ref`, nie aus dem Namen raten. Fragt die Person nach einem Notebook, das mehrfach passt, frag zurück, welches gemeint ist.
-2. `notebook_quellen` mit `action="find"`, `notebookId` und `query` findet Passagen mit Seite und Zeichenbereich. Hat das Thema mehrere Aspekte, suche je Aspekt einzeln.
-3. `notebook_quellen` mit `action="read"` liest den Zusammenhang einer Fundstelle (eine `seite`, eine `section` aus `action="outline"` oder ab `abschnitt.von`).
-4. Ein wörtliches Zitat prüfst du mit `action="cite"` und `zitat`. Mit `claim` statt `zitat` sucht das Werkzeug Sätze, die eine Behauptung belegen könnten.
-5. In der Antwort nennst du zu jedem Beleg Titel und Seite und nummerierst die Quellenliste selbst.
+1. `notebooks` mit `action="list"`. Die id steht im `ref`, nie aus dem Namen raten.
+2. `notebook_quellen` mit `action="list"` zeigt die Quellen, sortier- und filterbar (Datum, Typ, Gremium, Titel, Tag).
+3. `action="outline"` gliedert eine Quelle, `action="read"` liest sie: eine `seite`, eine `section` aus der Gliederung oder ab `abschnitt.von`.
+4. `action="cite"` mit `zitat` prüft ein wörtliches Zitat und nennt die Fundstelle; mit `claim` sucht es Sätze, die eine Behauptung belegen könnten.
 
 ## Zählen und ordnen
 
