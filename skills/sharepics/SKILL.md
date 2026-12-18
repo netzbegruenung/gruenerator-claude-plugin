@@ -1,6 +1,6 @@
 ---
 name: sharepics
-description: Sharepics (Social-Media-Grafiken im Design der Grünen) im Grünerator entwerfen. Für „Mach ein Sharepic zu …“, „Ich brauche eine Grafik für Instagram“, „Mach daraus ein Zitat-Bild / ein Karussell / eine Terminkachel“, „Welche Vorlagen passen zu meinem Post?“ und „Mach eine andere Variante“.
+description: Sharepics (Social-Media-Grafiken im Design der Grünen) im Grünerator entwerfen. Für „Mach ein Sharepic zu …“, „Ich brauche eine Grafik für Instagram“, „Mach daraus ein Zitat-Bild / ein Karussell / eine Terminkachel“, „Welche Vorlagen passen zu meinem Post?“ „Mach eine andere Variante“ und „Ändere die Überschrift“.
 ---
 
 # Sharepics entwerfen
@@ -15,7 +15,8 @@ Ein Sharepic entsteht in zwei Teilen: du klärst mit der Person, was draufsteht 
    - Will sie Gestaltungsideen oder Vorlagen, hol mit `sharepic_vorlagen` den Katalog ihres Landes und schlag höchstens drei passende vor, je mit einem Satz, warum sie zum Inhalt passen. Wähle nach der Struktur des Inhalts: eine Kernbotschaft, ein Zitat, eine Zahl, ein Termin, mehrere Argumente. Die gewählte Id geht als `vorlage` an `create_sharepic`.
    - Sonst lass beides weg: der Grünerator wählt die Form selbst.
 3. **`create_sharepic` aufrufen.** In `auftrag` steht alles, was draufstehen soll: Thema, Kernaussage, Fakten, Zahlen, Daten, Orte, Namen. Was wörtlich draufstehen soll, setzt du in Anführungszeichen. Das Werkzeug sieht den Chat nicht; was im Gespräch erarbeitet wurde, gehört vollständig in den Auftrag. Eine Größe (`4:5`, `1:1`, `9:16` …) nur, wenn die Person eine nennt.
-4. **Nachher.** Das Ergebnis nennt Formen, die auch passen würden. Biete sie in einem Satz an; wählt die Person eine, rufe `create_sharepic` mit derselben Auftrag und dieser `form` erneut auf. Für Änderungen an Texten und Gestaltung verweise auf das Grünerator-Studio, das der Link nach dem Speichern öffnet.
+4. **Nachher.** Das Ergebnis nennt Formen, die auch passen würden. Biete sie in einem Satz an; wählt die Person eine, rufe `create_sharepic` mit demselben Auftrag und dieser `form` erneut auf.
+5. **Überarbeiten.** Will die Person etwas ändern („kürzere Überschrift“, „anderes Foto“, „mach es grüner“), rufe `sharepic_ueberarbeiten` mit der Entwurfs-Kennung aus dem letzten Ergebnis (`sharepic-draft:…`) und dem Wunsch in ihren Worten auf, statt neu zu entwerfen: Aufbau und übrige Inhalte bleiben. Steht im Ergebnis „Nicht umgesetzt“, sag der Person das. Eine Kennung gilt 24 Stunden; für ein bereits gespeichertes Design verweise auf das Grünerator-Studio.
 
 ## Grenzen
 
