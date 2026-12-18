@@ -1,12 +1,13 @@
 # Grünerator für Claude
 
-Der [Grünerator](https://gruenerator.eu) ist die KI-Plattform für Bündnis 90/Die Grünen in Deutschland und die Grünen in Österreich. Dieses Plugin verbindet Claude mit dem Grünerator-Konto und bringt drei Skills mit, die Claude zeigen, wie es die Werkzeuge gut einsetzt.
+Der [Grünerator](https://gruenerator.eu) ist die KI-Plattform für Bündnis 90/Die Grünen in Deutschland und die Grünen in Österreich. Dieses Plugin verbindet Claude mit dem Grünerator-Konto und bringt vier Skills mit, die Claude zeigen, wie es die Werkzeuge gut einsetzt.
 
 ## Was es kann
 
 - **Belegt recherchieren** (`belegt-recherchieren`): Wahl- und Grundsatzprogramme, Beschlüsse der Landesverbände, das KommunalWiki und Texte der Böll-Stiftung durchsuchen und mit Quellen antworten.
 - **Notebooks befragen** (`notebook-befragen`): Fragen aus den eigenen Grünerator-Notebooks mit Seitenangaben beantworten, Zitate prüfen, Fundstellen zählen.
-- **Inhalte erstellen** (`inhalte-erstellen`): Dokumente, Tabellen, Präsentationen, Aufgabenboards und Sharepics im Grünerator-Konto anlegen, vorhandene Dokumente ändern und Inhalte in Projekte legen.
+- **Inhalte erstellen** (`inhalte-erstellen`): Dokumente, Tabellen, Präsentationen und Aufgabenboards im Grünerator-Konto anlegen, vorhandene Dokumente ändern und Inhalte in Projekte legen.
+- **Sharepics entwerfen** (`sharepics`): Inhalt, Form und Vorlage mit der Person klären, das Sharepic im Widget zeichnen lassen und andere Formen anbieten.
 
 ## Einrichten
 
