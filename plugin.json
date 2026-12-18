@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gruenerator",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Search Green party programmes and resolutions with sources, query your own notebooks, and create documents, boards and sharepics in your Grünerator account.",
   "author": {
     "name": "Moritz Wächter",

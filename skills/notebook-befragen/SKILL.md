@@ -12,9 +12,10 @@ Ein Notebook ist eine Wissenssammlung im Grünerator: hochgeladene Dateien, Webs
 ## Quellen lesen
 
 1. `notebooks` mit `action="list"`. Die id steht im `ref`, nie aus dem Namen raten.
-2. `notebook_quellen` mit `action="list"` zeigt die Quellen, sortier- und filterbar (Datum, Typ, Gremium, Titel, Tag).
-3. `action="outline"` gliedert eine Quelle, `action="read"` liest sie: eine `seite`, eine `section` aus der Gliederung oder ab `abschnitt.von`.
-4. `action="cite"` mit `zitat` prüft ein wörtliches Zitat und nennt die Fundstelle; mit `claim` sucht es Sätze, die eine Behauptung belegen könnten.
+2. Überblick ohne KI: `notebooks` mit `action="overview"` und der id (Umfang, Zeitraum, Gremien, Tags, Priorität, neueste Quellen).
+3. `notebook_quellen` mit `action="list"` zeigt die Quellen, sortier- und filterbar (Datum, Typ, Gremium, Titel, Tag).
+4. `action="outline"` gliedert eine Quelle, `action="read"` liest sie: eine `seite`, eine `section` aus der Gliederung oder ab `abschnitt.von`.
+5. `action="cite"` mit `zitat` prüft ein wörtliches Zitat und nennt die Fundstelle; mit `claim` sucht es Sätze, die eine Behauptung belegen könnten.
 
 ## Zählen und ordnen
 
