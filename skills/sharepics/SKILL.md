@@ -21,5 +21,5 @@ Ein Sharepic entsteht in zwei Teilen: du klärst mit der Person, was draufsteht 
 ## Grenzen
 
 - Gemalte KI-Bilder entstehen hier nicht. Fotos kommen aus der Stockfoto-Suche, sonst ist der Hintergrund eine Markenfarbe. Ein „Faktenbild“ mit gemaltem Motiv gibt es deshalb über diesen Weg nicht; für eine starke Zahl nimm die Form `zahl`.
-- Zeigt der Client kein Widget, steht nur die Beschreibung des Entwurfs im Ergebnis. Dann lässt sich das Sharepic im Grünerator-Chat unter gruenerator.eu erstellen.
+- Zeigt der Client kein Widget, steht nur die Beschreibung des Entwurfs im Ergebnis. Dann lässt sich das Sharepic direkt im Grünerator-Chat erstellen.
 - Sharepics sind Arbeitsmaterial der Person für ihre eigenen Kanäle. Gib ihnen keinen falschen Absender, etwa eine Person, die das Zitat nicht gesagt hat.
