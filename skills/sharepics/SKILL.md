@@ -16,7 +16,7 @@ Ein Sharepic entsteht in zwei Teilen: du klärst mit der Person, was draufsteht 
    - Sonst lass beides weg: der Grünerator wählt die Form selbst.
 3. **`create_sharepic` aufrufen.** In `auftrag` steht alles, was draufstehen soll: Thema, Kernaussage, Fakten, Zahlen, Daten, Orte, Namen. Was wörtlich draufstehen soll, setzt du in Anführungszeichen. Das Werkzeug sieht den Chat nicht; was im Gespräch erarbeitet wurde, gehört vollständig in den Auftrag. Eine Größe (`4:5`, `1:1`, `9:16` …) nur, wenn die Person eine nennt.
 4. **Nachher.** Das Ergebnis nennt Formen, die auch passen würden. Biete sie in einem Satz an; wählt die Person eine, rufe `create_sharepic` mit demselben Auftrag und dieser `form` erneut auf.
-5. **Überarbeiten.** Will die Person etwas ändern („kürzere Überschrift“, „anderes Foto“, „mach es grüner“), rufe `sharepic_ueberarbeiten` mit der Entwurfs-Kennung aus dem letzten Ergebnis (`sharepic-draft:…`) und dem Wunsch in ihren Worten auf, statt neu zu entwerfen: Aufbau und übrige Inhalte bleiben. Steht im Ergebnis „Nicht umgesetzt“, sag der Person das. Eine Kennung gilt 24 Stunden; für ein bereits gespeichertes Design verweise auf das Grünerator-Studio.
+5. **Überarbeiten.** Will die Person etwas ändern („kürzere Überschrift“, „anderes Foto“, „mach es grüner“), rufe `sharepic_ueberarbeiten` mit der Entwurfs-Kennung aus dem letzten Ergebnis und dem Wunsch in ihren Worten auf, statt neu zu entwerfen: Aufbau und übrige Inhalte bleiben. Steht im Ergebnis „Nicht umgesetzt“, sag der Person das. Eine Kennung gilt 24 Stunden; für ein bereits gespeichertes Design verweise auf das Grünerator-Studio.
 
 ## Grenzen
 
