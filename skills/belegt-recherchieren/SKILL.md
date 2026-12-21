@@ -29,10 +29,12 @@ Der Grünerator liefert Passagen mit Fundstelle, keine fertigen Antworten. Die A
    Bevor du ein unbekanntes Notebook durchsuchst, zeigt `notebooks` mit `action="overview"` ohne KI, was darin steckt: Umfang, Zeitraum, Themen, Personen und die neuesten Quellen.
 5. **Nachlesen statt raten.** Jeder Treffer trägt `notebookId` und `sourceId`. Reicht der Auszug nicht, liest `notebook_quellen` mit `action="read"`, derselben `notebookId` und `sourceId` den Zusammenhang, ab `abschnitt.von` = `charStart` oder auf der `seite` des Treffers. Mit `detail: "full"` kommt gleich die ganze Passage mit.
 6. **Zitate prüfen.** Ein wörtliches Zitat vor der Ausgabe mit `notebook_quellen`, `action="cite"` und `zitat` gegen die Quelle prüfen.
-7. **Schreiben und belegen.** Zu jeder Aussage die Quelle mit Titel, Seite und Link aus dem Treffer. Treffer mit gleichem `ref` sind eine Quelle; nummeriere deine Quellenliste selbst. Was die Treffer nicht hergeben, sagst du offen.
+7. **Quellen gewichten.** Jeder Treffer nennt, soweit bekannt, Art (`contentType`, etwa „Beschluss“ oder „Pressemitteilung“), Herausgeber (`publisher`, etwa Landesverband oder Fraktion) und Datum (`date`). Bei „aktuell“ oder „Wie stehen sie zu …?“ zählt das Neueste, und ein Wahlprogramm oder Beschluss der Partei wiegt mehr als eine Pressemitteilung oder ein Papier der Fraktion. Sag in der Antwort, aus welchem Jahr und von wem eine Aussage stammt. Fehlt das Datum, sag auch das, statt eines zu vermuten.
+8. **Schreiben und belegen.** Zu jeder Aussage die Quelle mit Titel, Seite und Link aus dem Treffer. Treffer mit gleichem `ref` sind eine Quelle; nummeriere deine Quellenliste selbst. Was die Treffer nicht hergeben, sagst du offen.
 
 ## Ergebnis lesen
 
+- `contentType`, `publisher` und `date` sagen, was für eine Quelle es ist, von wem und von wann. `null` heißt „unbekannt“, nicht „alt“.
 - `score` gilt für die Passage, nicht für das ganze Dokument. `matched: true` heißt, der Suchbegriff steht wörtlich darin.
 - `unavailable` nennt Ziele, die nicht durchsucht wurden. Das heißt „nicht nachgesehen“, nicht „steht nicht drin“ — sag es so.
 
