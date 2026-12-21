@@ -4,7 +4,7 @@
 set -euo pipefail
 
 root="$(git rev-parse --show-toplevel)"
-out="${1:-$PWD/gruenerator-openai.zip}"
+out="$(cd "$(dirname "${1:-gruenerator-openai.zip}")" && pwd)/$(basename "${1:-gruenerator-openai.zip}")"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 
