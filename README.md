@@ -34,10 +34,4 @@ AGPL-3.0, wie der Grünerator selbst. Dieses Repository enthält nur das Plugin.
 
 ## ChatGPT und Codex
 
-Dieselben Skills bilden auch das Plugin für das Plugin-Verzeichnis von OpenAI. Dessen Manifeste (`plugin.json` im Format Agent Plugins mit den OpenAI-Angaben unter `extensions.com.openai`, `mcp.json` mit OAuth und dynamischer Clientregistrierung, `assets/icon.png`) liegen auf dem Branch `openai`, weil das Claude-Verzeichnis Dateien außerhalb seiner erlaubten Liste auf `main` ablehnt. Das ZIP für den Upload im OpenAI-Dashboard baut das Skript auf demselben Branch (die Skills holt es von `main`):
-
-```bash
-git switch openai && scripts/build-openai-zip.sh
-```
-
-Testzugang und Demo-Video gehören nicht ins ZIP, sie werden im Dashboard unter „Prüfdetails“ eingetragen. Den Domain-Nachweis liefert `https://gruenerator.eu/.well-known/openai-apps-challenge` (Challenge Base URL `https://gruenerator.eu`).
+Dieselben Skills bilden auch das Plugin für das Plugin-Verzeichnis von OpenAI. Dessen Manifeste liegen auf dem Branch `openai`, weil das Claude-Verzeichnis Dateien außerhalb seiner erlaubten Liste auf `main` ablehnt. Wie das Paket für den Upload gebaut wird, steht im README dieses Branches.
