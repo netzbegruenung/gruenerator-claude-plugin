@@ -7,7 +7,7 @@ Der [Grünerator](https://gruenerator.eu) ist die KI-Plattform für Bündnis 90/
 - **Belegt recherchieren** (`belegt-recherchieren`): Wahl- und Grundsatzprogramme, Beschlüsse der Landesverbände, Parlamentstexte, das KommunalWiki und die eigenen Notebooks in einem Zug durchsuchen und mit Fundstellen antworten.
 - **Notebooks befragen** (`notebook-befragen`): die Quellen eines Notebooks auflisten, gliedern und lesen, Zitate prüfen, Fundstellen zählen, Notebooks pflegen.
 - **Inhalte erstellen** (`inhalte-erstellen`): Dokumente, Tabellen, Präsentationen und Aufgabenboards im Grünerator-Konto anlegen, vorhandene Dokumente ändern und Inhalte in Projekte legen.
-- **Sharepics entwerfen** (`sharepics`): Inhalt, Form und Vorlage mit der Person klären, das Sharepic im Widget zeichnen lassen und andere Formen anbieten.
+- **Sharepics entwerfen** (`sharepics`): Texte, Motiv und Form mit der Person klären, zwischen Baukasten und freier Gestaltung wählen, das Sharepic im Widget zeigen lassen und Änderungen nachreichen.
 
 ## Einrichten
 
