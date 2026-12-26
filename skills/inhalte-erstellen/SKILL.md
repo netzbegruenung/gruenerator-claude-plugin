@@ -11,7 +11,7 @@ Alles, was diese Werkzeuge anlegen, landet im Grünerator-Konto der angemeldeten
 
 - **Dokument, Tabelle, Präsentation:** `create_document` mit `kind` (`document`, `sheet`, `presentation`) und einem `prompt`, der alle Inhalte, Fakten und Zahlen enthält, die vorkommen sollen. Was im Gespräch erarbeitet wurde, gehört vollständig in den `prompt`, das Werkzeug sieht den Chat nicht.
 - **Aufgabenboard:** `create_board` mit Thema, Aufgaben und gewünschten Spalten.
-- **Sharepic:** `create_sharepic`; wie du Inhalt, Form und Vorlage mit der Person klärst, beschreibt der Skill `sharepics`.
+- **Sharepic:** `create_sharepic`; wie du Texte, Motiv, Form oder freie Gestaltung mit der Person klärst, beschreibt der Skill `sharepics`.
 - **Im Projekt:** `create_document` und `create_board` nehmen `groupId` oder `groupName`; dann entsteht der Inhalt direkt im Projekt und alle Mitglieder können ihn bearbeiten. Was ein Projekt mitbringt (Anweisungen, Notebooks, Rezepte, Dateien), liefert `projekt_kontext`.
 
 ## Wiederkehrende Aufgaben
